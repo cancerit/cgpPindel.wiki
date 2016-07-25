@@ -182,4 +182,4 @@ SOFT (applied to all)
 
 Pass when depth in original BWA mapping is >= 10 in both Mutant and Wildtype.
 
-(unused)
+WGS
