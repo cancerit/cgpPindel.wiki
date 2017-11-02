@@ -67,7 +67,7 @@ WXS,RG,GERM
 
 ## F003
 
-Pass when >= 3 Mutant reads in either direction or >=2bp Mutant reads in both directions.
+Pass when >= 3 Mutant reads in either direction or >=2 Mutant reads in both directions.
 
 _F003-F005 are actually a single filter broken down into easier to manage chunks_
 
