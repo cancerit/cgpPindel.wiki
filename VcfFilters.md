@@ -69,7 +69,7 @@ WXS,RG,GERM
 
 Pass when >= 3 Mutant reads in either direction or >=2 Mutant reads in both directions.
 
-_F003-F005 are actually a single filter broken down into easier to manage chunks_
+_F003-F005_ are actually a single filter broken down into easier to manage chunks_
 
 WXS,TG
 
@@ -81,7 +81,7 @@ Pass when >=10 and < 200 Mutant reads (evidence on both strands >= 0.05 total de
 
 WXS,WGS,TG
 
-_F003-F005 are actually a single filter broken down into easier to manage chunks
+_F003-F005_ are actually a single filter broken down into easier to manage chunks
 
 ## F005
 
@@ -91,7 +91,7 @@ Pass when >= 200 Mutant reads (evidence on both strands >= 0.04 total depth) or 
 
 WXS,WGS,TG
 
-_F003-F005 are actually a single filter broken down into easier to manage chunks
+_F003-F005_ are actually a single filter broken down into easier to manage chunks
 
 ## F006
 
