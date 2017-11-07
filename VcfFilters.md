@@ -75,9 +75,9 @@ WXS,TG
 
 ## F004
 
-Pass when < 10 Mutant reads.
+Pass when < 10 tumour depth reads.
 
-Pass when >=10 and < 200 Mutant reads (evidence on both strands >= 0.05 total depth) or (single strand evidence >=0.08 same strand depth).
+Pass when >=10 and < 200 tumour depth reads and variant (on both strands >= 0.05 total depth) or (single strand evidence >=0.08 same strand depth).
 
 WXS,WGS,TG
 
@@ -85,9 +85,9 @@ _F003-F005_ are actually a single filter broken down into easier to manage chunk
 
 ## F005
 
-Pass when < 200 Mutant reads.
+Pass when < 200 tumour depth reads.
 
-Pass when >= 200 Mutant reads (evidence on both strands >= 0.04 total depth) or (single strand evidence >=0.04 same strand depth).
+Pass when >= 200 tumour depth reads and variant (on both strands >= 0.04 total depth) or (single strand evidence >=0.04 same strand depth).
 
 WXS,WGS,TG
 
