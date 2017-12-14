@@ -161,7 +161,7 @@ N/A - legacy
 
 # F015
 
-Pass when no reads from combined unique BWA+Pindel count of event from Wiltype.
+Pass when no reads from combined unique BWA+Pindel count of event from Wildtype.
 
 WGS
 
