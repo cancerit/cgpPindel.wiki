@@ -96,6 +96,7 @@ _F003-F005_ are actually a single filter broken down into easier to manage chunk
 ## F006
 
 Pass when event length is > 4 bp
+or
 Pass when event <= 4 bp and INFO item 'REP' <= 9.
 
 > Here is a brief description of how the cgpPindel repeats metric works:
