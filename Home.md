@@ -8,4 +8,5 @@ The following are primary sources of information:
 
 * [Current Protocols in Bioinformatics paper](http://onlinelibrary.wiley.com/doi/10.1002/0471250953.bi1507s52/full)
 * [Execution](wiki/Execution)
-* [Vcf Filters](wiki/VcfFilters)
+* [VCF Output](wiki/VCF-Output)
+* [VCF Filters](wiki/VcfFilters)
