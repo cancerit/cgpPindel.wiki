@@ -40,7 +40,7 @@ germline.  Filters of this type will be annotated with 'GERM'.
 # Filter Rules
 
 The filters have a numeric suffix.  In some cases values are skipped as the filter
-has been retired.  Some filter rules also exist in 2 forms, one with an 'F' prefix and one with an 'FF' prefix.  The 'FF' version of the rules were applied when filtering using fragment based counting.
+has been retired.  Some filter rules also exist in 2 forms, one with an 'F' prefix and one with an 'FF' prefix.  The 'FF' version of the rules are applied when filtering using fragment based counting.
 
 Terminology:
 
