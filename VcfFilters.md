@@ -183,3 +183,20 @@ SOFT (applied to all)
 Pass when depth in original BWA mapping is >= 10 in both Mutant and Wildtype.
 
 WGS
+
+# FF019
+
+Pass when Tumour supporting fragments >= 3 or tumour fraction of supporting fragments >= 0.05
+
+WXS
+
+# FF020
+
+With WildType FD < 200, pass when one of the following is true:
+- WildType FC <= 1 and WildType FD >= 10 and WildType FC <= 0.1 * Tumour FC
+- WildType FC = 1 or 2 and WildType FC/FD <= 0.05 and Tumour FC/FD >= 0.2
+
+With WildType FD >= 200, pass when WildType FC/FD<=0.02 and Tumour FC/FD>=0.20
+
+WXS
+
