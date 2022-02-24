@@ -37,7 +37,7 @@ germline.  Filters of this type will be annotated with 'GERM'.
 
 ----
 
-# Filter Rules
+## Filter Rules
 
 The filters have a numeric suffix.  In some cases values are skipped as the filter
 has been retired.  Some filter rules also exist in 2 forms, one with an 'F' prefix and one with an 'FF' prefix.  The 'FF' version of the rules are applied when filtering using fragment based counting.
@@ -49,7 +49,7 @@ Terminology:
 * Reads = Number of reads exhibiting the called event.
 * Depth = Number of reads ref or otherwise across this region.
 
-## F001/FF001
+### F001/FF001
 
 Pass when more reads are found by pindel in the Mutant sample than the Wildtype.
 
@@ -57,7 +57,7 @@ Failure indicates likely germline call.
 
 WXS,TG,GERM
 
-## F002/FF002
+### F002/FF002
 
 Pass when event is <= 4bp or >4bp and no calls in wildtype.
 
@@ -65,7 +65,7 @@ Failure indicates likely germline call.
 
 WXS,RG,GERM
 
-## F003/FF03
+### F003/FF03
 
 Pass when >= 3 Mutant reads in either direction or >=2 Mutant reads in both directions.
 
@@ -73,7 +73,7 @@ _F003-F005_ are actually a single filter broken down into easier to manage chunk
 
 WXS,TG
 
-## F004/FF004
+### F004/FF004
 
 Pass when < 10 tumour depth reads.
 
@@ -83,7 +83,7 @@ WXS,WGS,TG
 
 _F003-F005_ are actually a single filter broken down into easier to manage chunks
 
-## F005/FF005
+### F005/FF005
 
 Pass when < 200 tumour depth reads.
 
@@ -93,7 +93,7 @@ WXS,WGS,TG
 
 _F003-F005_ are actually a single filter broken down into easier to manage chunks
 
-## F006/FF006
+### F006/FF006
 
 * Pass when event length is > 4 bp
 * Pass when event <= 4 bp and INFO item 'REP' <= 9.
@@ -115,7 +115,7 @@ tuple CAT in the deletion. So in this case the repeat count would be 6.
 
 WXS,WGS,TG
 
-## F007/FF007
+### F007/FF007
 
 Pass when Mutant reads > 5 and Wildtype depth >= 0.08 * Mutant reads.
 
@@ -123,29 +123,31 @@ WXS,TG
 
 _Specifically for high depth sequencing types, checks sufficient normal coverage_
 
-# F008/FF008
+### F008/FF008
 
 Pass when Wiltype reads <= 0.05 * Tumour reads.
 
 WXS,TG
 
-# F009/FF009
+### F009/FF009
 
 Pass when in gene footprint (tabix bed input).
 
 WXS
 
-# F010/FF010
+### F010/FF010
 
-Pass when no overlapping records in Unmatched normal panel (tabix bed input).
+Pass when no overlapping records in Unmatched normal panel (tabix gff3 input).  Also see FF021.
+
+Only uses the start position of an event, when matching discards if _**any**_ overlaps.
 
 WXS,WGS
 
-# F011
+### F011
 
 N/A - legacy
 
-# F012/FF012
+### F012/FF012
 
 Pass when event >= 11 bp.
 
@@ -155,42 +157,42 @@ Pass when < 11 bp and > 9 depth on both strands and event is not seen in 0.2 of 
 
 WGS,GERM
 
-# F013/F014
+### F013/F014
 
 N/A - legacy
 
-# F015/FF015
+### F015/FF015
 
 Pass when no reads from combined unique BWA+Pindel count of event from Wildtype.
 
 WGS
 
-# F016/FF016
+### F016/FF016
 
 Pass when Mutant has > 4 reads from pindel && > 0 reads from BWA mapping.
 Pass when Mutant has > 4 reads from pindel, REP=0 and pindel evidence on both strands.
 
 WGS
 
-# F017/FF017
+### F017/FF017
 
 Pass when variant doesn't overlap with a simple repeat.
 
 SOFT (applied to all)
 
-# F018/FF018
+### F018/FF018
 
 Pass when depth in original BWA mapping is >= 10 in both Mutant and Wildtype.
 
 WGS
 
-# FF019
+### FF019
 
 Pass when Tumour supporting fragments >= 3 or tumour fraction of supporting fragments >= 0.05
 
 WXS
 
-# FF020
+### FF020
 
 With WildType FD < 200, pass when one of the following is true:
 - WildType FC <= 1 and WildType FD >= 10 and WildType FC <= 0.1 * Tumour FC
@@ -200,3 +202,10 @@ With WildType FD >= 200, pass when WildType FC/FD<=0.02 and Tumour FC/FD>=0.20
 
 WXS
 
+### FF021
+
+Pass when no matching event in Unmatched normal panel (tabix bed input).  Also see F010/FF010.
+
+Uses the exact event range (RS/RE) and the event type (PC).
+
+WXS,WGS
