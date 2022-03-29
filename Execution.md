@@ -62,7 +62,7 @@ The number of contigs is calculated to be the total number of references found i
 * HPV sequence: NC_007605
 * Unlocalized genomic contigs: GL*
 
-The recommended exclude pattern for this genome build is `-e NC_007605,hs37d5,GL%`. This results in N being 25 for the `-p pindel` and `-p pin2vcf` steps described above/below.
+The recommended exclude pattern for this genome build is `-e NC_007605,hs37d5,GL%` where `%` is used as a wildcard. This results in N being 25 for the `-p pindel` and `-p pin2vcf` steps described above/below.
 **NB It is also now possible to pass a file instead of a `-e` exclude string**
 
 ![](images/cgpPindelDetailed.png)
